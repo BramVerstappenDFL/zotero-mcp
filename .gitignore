@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Plugin build output
+plugin/dist/
+*.xpi
+
+# Local tooling and OS files
+.claude/
+.DS_Store
+
+# Never commit the bridge token if it ends up here
+mcp-bridge-token

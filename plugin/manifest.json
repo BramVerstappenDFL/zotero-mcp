@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "MCP Bridge",
+  "version": "0.3.0",
+  "description": "Local HTTP endpoints that let an MCP server read and organize this Zotero library.",
+  "author": "Bram Verstappen",
+  "applications": {
+    "zotero": {
+      "id": "mcp-bridge@zotero-mcp.local",
+      "update_url": "https://localhost/zotero-mcp/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}
